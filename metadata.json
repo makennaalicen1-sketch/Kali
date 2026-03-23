@@ -1,0 +1,5 @@
+{
+  "name": "NetHunter Web UI Simulator",
+  "description": "A simulated web-based interface for a security toolkit, featuring categorized tools and simulated terminal output.",
+  "requestFramePermissions": []
+}
